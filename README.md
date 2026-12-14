@@ -6,7 +6,7 @@ The extension provides a custom route `/yotpo-rewards` that displays the Yotpo R
 
 ## Requirements
 
-PWA 7.35.0 or newer, the first version with a configurable tab bar. Until 7.35.0 is released, the extension declares `@shopgate/engage` `>=7.35.0-alpha.5`; with the release the range moves to `>=7.35.0` and the `@shopgate` dev dependencies to `^7.35.0`, with a fresh lockfile.
+PWA 7.35.0 or newer, the first version with a configurable tab bar.
 
 ## Tab bar
 

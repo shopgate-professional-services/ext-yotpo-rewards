@@ -7,8 +7,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 ## 2.0.0
 
 ### BREAKING
-- Requires PWA 7.35.0 or newer (`@shopgate/engage >=7.35.0-alpha.5` until 7.35.0 is released; then
-  the range moves to `>=7.35.0`).
+- Requires PWA 7.35.0 or newer (`@shopgate/engage >=7.35.0`).
 - The rewards tab no longer adds itself to the tab bar. It is a tab bar item that merchants add in
   the Theme Config of the admin ("Rewards" / "Prämien"). After the update, the tab is missing until
   the merchant adds it there and publishes. The admin offers the item once the shop's app runs this
